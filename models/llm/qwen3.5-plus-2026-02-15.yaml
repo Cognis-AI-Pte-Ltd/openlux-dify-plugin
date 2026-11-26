@@ -1,0 +1,28 @@
+model: qwen3.5-plus-2026-02-15
+label:
+  en_US: qwen3.5-plus-2026-02-15
+model_type: llm
+features:
+  - agent-thought
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+  - vision
+model_properties:
+  mode: chat
+  context_size: 1000000
+parameter_rules:
+  - name: temperature
+    use_template: temperature
+  - name: top_p
+    use_template: top_p
+  - name: max_tokens
+    use_template: max_tokens
+    default: 8192
+    min: 1
+    max: 65536
+pricing:
+  input: "0.2"
+  output: "1.2"
+  unit: "0.000001"
+  currency: USD

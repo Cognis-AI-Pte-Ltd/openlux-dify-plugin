@@ -1,0 +1,38 @@
+model: claude-opus-5-5
+label:
+  en_US: claude-opus-5-5
+model_type: llm
+features:
+  - agent-thought
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+  - vision
+model_properties:
+  mode: chat
+  context_size: 1000000
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    default: 8192
+    min: 1
+    max: 128000
+  - name: reasoning_effort
+    type: string
+    required: false
+    label:
+      en_US: Reasoning effort
+    help:
+      en_US: How much the model reasons before answering. Leave it unset to use the model default.
+    options:
+      - none
+      - low
+      - medium
+      - high
+      - xhigh
+      - max
+pricing:
+  input: "0.35296"
+  output: "1.7648"
+  unit: "0.000001"
+  currency: USD

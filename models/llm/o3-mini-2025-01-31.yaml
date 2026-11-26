@@ -1,0 +1,42 @@
+model: o3-mini-2025-01-31
+label:
+  en_US: o3-mini-2025-01-31
+model_type: llm
+features:
+  - agent-thought
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+  - structured-output
+model_properties:
+  mode: chat
+  context_size: 200000
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    default: 8192
+    min: 1
+    max: 100000
+  - name: reasoning_effort
+    type: string
+    required: false
+    label:
+      en_US: Reasoning effort
+    help:
+      en_US: How much the model reasons before answering. Leave it unset to use the model default.
+    options:
+      - low
+      - medium
+      - high
+  - name: response_format
+    use_template: response_format
+    options:
+      - text
+      - json_schema
+  - name: json_schema
+    use_template: json_schema
+pricing:
+  input: "0.0484"
+  output: "0.1936"
+  unit: "0.000001"
+  currency: USD

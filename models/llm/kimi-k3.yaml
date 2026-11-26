@@ -1,0 +1,43 @@
+model: kimi-k3
+label:
+  en_US: kimi-k3
+model_type: llm
+features:
+  - agent-thought
+  - tool-call
+  - multi-tool-call
+  - stream-tool-call
+  - vision
+  - structured-output
+model_properties:
+  mode: chat
+  context_size: 1048576
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    default: 8192
+    min: 1
+    max: 1048576
+  - name: reasoning_effort
+    type: string
+    required: false
+    label:
+      en_US: Reasoning effort
+    help:
+      en_US: How much the model reasons before answering. Leave it unset to use the model default.
+    options:
+      - low
+      - high
+      - max
+  - name: response_format
+    use_template: response_format
+    options:
+      - text
+      - json_schema
+  - name: json_schema
+    use_template: json_schema
+pricing:
+  input: "0.9"
+  output: "4.5"
+  unit: "0.000001"
+  currency: USD
