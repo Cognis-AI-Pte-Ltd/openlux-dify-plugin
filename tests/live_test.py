@@ -91,6 +91,9 @@ def run(llm, schema):
     creds = {"api_key": KEY}
     ask = [UserPromptMessage(content="Reply with the single word: pong")]
     params = {"max_tokens": 2048}
+    # vision answers can need room for reasoning, but never above the model's own max_tokens rule
+    cap = next((r.max for r in (schema.parameter_rules or []) if r.name == "max_tokens" and r.max), 8192)
+    vision_max = int(min(8192, cap))
 
     text, _ = collect(llm.invoke(m, dict(creds), ask, params, stream=False))
     check(f"{m} blocking", "pong" in answer(text).lower(), text[-40:])
@@ -132,7 +135,7 @@ def run(llm, schema):
                 ]
             )
         ]
-        text, _ = collect(llm.invoke(m, dict(creds), img, {**params, "max_tokens": 8192}, stream=True))
+        text, _ = collect(llm.invoke(m, dict(creds), img, {**params, "max_tokens": vision_max}, stream=True))
         check(f"{m} vision", re.search(r"\bred\b", answer(text), re.IGNORECASE) is not None, text[-40:])
 
 

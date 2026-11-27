@@ -7,7 +7,6 @@ features:
   - multi-tool-call
   - stream-tool-call
   - vision
-  - structured-output
 model_properties:
   mode: chat
   context_size: 128000
@@ -21,13 +20,6 @@ parameter_rules:
     default: 4096
     min: 1
     max: 4096
-  - name: response_format
-    use_template: response_format
-    options:
-      - text
-      - json_schema
-  - name: json_schema
-    use_template: json_schema
 pricing:
   input: "4.4"
   output: "13.2"
