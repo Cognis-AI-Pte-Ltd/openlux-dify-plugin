@@ -29,7 +29,7 @@ parameter_rules:
   - name: json_schema
     use_template: json_schema
 pricing:
-  input: "0.11"
-  output: "0.44"
+  input: "0.25"
+  output: "1"
   unit: "0.000001"
   currency: USD

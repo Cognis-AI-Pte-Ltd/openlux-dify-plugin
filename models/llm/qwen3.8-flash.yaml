@@ -33,7 +33,7 @@ parameter_rules:
       - medium
       - xhigh
 pricing:
-  input: "0.1125"
-  output: "0.3525"
+  input: "0.075"
+  output: "0.235"
   unit: "0.000001"
   currency: USD

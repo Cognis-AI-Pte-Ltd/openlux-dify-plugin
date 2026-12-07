@@ -10,7 +10,7 @@
 
 ## Usage
 
-The plugin lists 135 chat models. Pick one in any Chatflow, Workflow, Agent or Chatbot app. Models that support it accept tool calling, image input, a JSON Schema response format and a reasoning effort setting, and each model shows only the parameters it supports.
+The plugin lists 104 chat models. Pick one in any Chatflow, Workflow, Agent or Chatbot app. Models that support it accept tool calling, image input, a JSON Schema response format and a reasoning effort setting, and each model shows only the parameters it supports.
 
 To use an OpenLux model that is not in the list, choose **Add Model**, enter its model ID from https://www.openlux.ai/console/models and fill in its context size.
 

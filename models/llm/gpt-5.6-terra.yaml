@@ -30,7 +30,6 @@ parameter_rules:
     help:
       en_US: How much the model reasons before answering. Leave it unset to use the model default.
     options:
-      - none
       - low
       - medium
       - high
