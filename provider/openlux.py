@@ -4,7 +4,7 @@ from dify_plugin.errors.model import CredentialsValidateFailedError
 
 # Cheap models that OpenLux serves from many groups. The check moves on when one is briefly unavailable,
 # so a short upstream outage on a single model does not block setup. A bad key fails on every model.
-CHECK_MODELS = ("gpt-4o-mini", "gemini-3.1-flash-lite", "deepseek-v4-pro")
+CHECK_MODELS = ("claude-haiku-5-5", "deepseek-v4.1-flash", "gpt-6-luna")
 
 
 class OpenLuxModelProvider(ModelProvider):

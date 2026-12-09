@@ -6,11 +6,11 @@
 
 1. Create an OpenLux account and an API key at https://www.openlux.ai/register?channel=c_zjr3unxd.
 2. In Dify, open **Settings > Model Provider**, find **OpenLux** and click **Setup**.
-3. Paste the API key and save. Dify checks the key with a short request to `gpt-4o-mini`.
+3. Paste the API key and save. Dify checks the key with a short request to `claude-haiku-5-5`.
 
 ## Usage
 
-The plugin lists 104 chat models. Pick one in any Chatflow, Workflow, Agent or Chatbot app. Models that support it accept tool calling, image input, a JSON Schema response format and a reasoning effort setting, and each model shows only the parameters it supports.
+The plugin lists 68 chat models. Pick one in any Chatflow, Workflow, Agent or Chatbot app. Models that support it accept tool calling, image input, a JSON Schema response format and a reasoning effort setting, and each model shows only the parameters it supports.
 
 To use an OpenLux model that is not in the list, choose **Add Model**, enter its model ID from https://www.openlux.ai/console/models and fill in its context size.
 
